@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0d6efd">
+    <title>Projet Phase 3 - Optimisation Mobile</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <style>
+        :root { --primary-color: #0d6efd; }
+        body { 
+            text-rendering: optimizeLegibility; 
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden; 
+        }
+        /* Ajustements pour petits écrans */
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8rem !important; }
+            .section-padding { padding: 40px 0; }
+        }
+        .nav-link { padding: 12px 15px !important; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">TECH_DESIGN</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMain">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Services</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-primary w-100" href="#contacto">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center gy-4 text-center text-lg-start">
+                <div class="col-12 col-lg-5 order-1 order-lg-2">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=500" class="img-fluid rounded-4 shadow-sm" alt="Mobile design">
+                </div>
+                <div class="col-12 col-lg-7 order-2 order-lg-1">
+                    <h1 class="display-4 fw-bold mb-3">Optimisé pour Google Chrome</h1>
+                    <p class="lead mb-4 text-muted">Cette interface s'adapte parfaitement à votre pouce. Navigation fluide, boutons accessibles et temps de chargement éclair.</p>
+                    <div class="d-grid d-md-block">
+                        <button class="btn btn-dark btn-lg px-5">Découvrir</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="servicios" class="container py-5">
+        <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 border-0 shadow-sm p-3">
+                    <div class="card-body">
+                        <i class="bi bi-phone text-primary fs-1"></i>
+                        <h4 class="mt-3">Mobile First</h4>
+                        <p class="text-muted">Conçu pour les smartphones, adapté pour les ordinateurs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 border-0 shadow-sm p-3">
+                    <div class="card-body">
+                        <i class="bi bi-cursor text-primary fs-1"></i>
+                        <h4 class="mt-3">Tactile</h4>
+                        <p class="text-muted">Boutons larges pour éviter les erreurs de clic sur mobile.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-4">
+                <div class="card h-100 border-0 shadow-sm p-3">
+                    <div class="card-body">
+                        <i class="bi bi-google text-primary fs-1"></i>
+                        <h4 class="mt-3">Chrome Ready</h4>
+                        <p class="text-muted">Testé sur Chrome DevTools pour une performance maximale.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
